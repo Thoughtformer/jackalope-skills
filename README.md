@@ -1,6 +1,6 @@
 # Jackalope skills
 
-Six agent skills for taking work from a rough idea to a clean, designed result. Each is a plain `SKILL.md` folder. MIT.
+Eight agent skills for taking work from a rough idea to a clean, designed result. Each is a plain `SKILL.md` folder. MIT.
 
 ## Install
 | Agent | Command |
@@ -42,10 +42,20 @@ Call one with `/jackalope:name` (Claude Code), `$name` (Codex) or `/name` (other
 **Use it:** on inherited, tangled or fragile code.
 **Why:** cleanup without tests or priorities breaks things. See [hotspot analysis](https://understandlegacycode.com/blog/focus-refactoring-with-hotspots-analysis/).
 
+### corral
+**Does:** backs up a disordered folder, plans a professional layout, waits for approval, then moves files and fixes references. It archives rather than deletes.
+**Use it:** before `git init` on a folder full of loose files and copies.
+**Why:** putting disorder into git keeps it in the history.
+
+### backtrail
+**Does:** builds a planned, ordered set of commits for work that was never under version control, after a secrets check. It does not backdate or invent versions.
+**Use it:** before the first commit or push of existing work.
+**Why:** one giant first commit is hard to review, and a faked timeline is a false record.
+
 ### lean-execution
 **Does:** the task you gave and nothing else.
 **Use it:** when the work is fully specified. It is off until you call it.
 **Why:** unrequested refactors, test runs and files cost time and review effort.
 
 ## Do they work?
-Partly shown. In [a small with-and-without test](evals/RESULTS.md), `roundup`, `antlers` and `tuneup` made the agent stop and involve the user 3 times out of 3, against 0 out of 3 without. `trailhead`, `kindling` and `lean-execution` showed no measured difference. The test does not measure whether the finished software is better.
+Partly shown. In [a small with-and-without test](evals/RESULTS.md), `roundup`, `antlers` and `tuneup` made the agent stop and involve the user 3 times out of 3, against 0 out of 3 without. `trailhead`, `kindling` and `lean-execution` showed no measured difference. `corral` and `backtrail` were run once on a small messy sample project, with no comparison. The test does not measure whether the finished software is better.
