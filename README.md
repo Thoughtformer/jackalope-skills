@@ -1,6 +1,6 @@
 # Jackalope skills
 
-Eight agent skills for taking work from a rough idea to a clean, designed result. Each is a plain `SKILL.md` folder. MIT.
+Twelve agent skills for taking work from a rough idea to a clean, designed result. Each is a plain `SKILL.md` folder. MIT.
 
 ## Install
 | Agent | Command |
@@ -56,6 +56,24 @@ Call one with `/jackalope:name` (Claude Code), `$name` (Codex) or `/name` (other
 **Does:** the task you gave and nothing else.
 **Use it:** when the work is fully specified. It is off until you call it.
 **Why:** unrequested refactors, test runs and files cost time and review effort.
+
+### blaze
+**Does:** a short spec with checkable acceptance points and listed assumptions, then small ordered task files. Waits for your approval at each.
+**Use it:** once the goal is clear, before code.
+
+### tracker
+**Does:** answers how code works or why, marking each claim as seen or inferred.
+**Use it:** before changing code you do not know.
+
+### showdown
+**Does:** runs the checks and the real thing, then reports findings labelled proven or suspected.
+**Use it:** before accepting or shipping work.
+
+### campfire
+**Does:** turns repeated mistakes into a check, or at last resort one line of instruction. You choose.
+**Use it:** after a task, or when something goes wrong twice.
+
+These four are adapted from [mattpocock/skills](https://github.com/mattpocock/skills) (MIT, © Matt Pocock; commit 688f28b: to-spec, to-tickets, code-review, retro) and [pstack](https://github.com/cursor/plugins/tree/main/pstack) (MIT, © Lauren Tan; commit 3f7f415: architect, how, why, prove-it-works, encode-lessons-in-structure), with ideas from [superpowers](https://github.com/obra/superpowers) and [agent-skills](https://github.com/addyosmani/agent-skills) (both MIT).
 
 ## Do they work?
 Partly shown. In [a small with-and-without test](evals/RESULTS.md), `roundup`, `antlers` and `tuneup` made the agent stop and involve the user 3 times out of 3, against 0 out of 3 without. `trailhead`, `kindling` and `lean-execution` showed no measured difference. `corral` and `backtrail` were run once on a small messy sample project, with no comparison. The test does not measure whether the finished software is better.
