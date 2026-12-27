@@ -2,6 +2,8 @@
 
 Twelve agent skills for taking work from a rough idea to a clean, designed result. Each is a plain `SKILL.md` folder. MIT.
 
+The [Jackalope](https://github.com/Thoughtformer/jackalope) app (v0.5.1 and later) installs this pack and tells each agent on a project team which skill to use when.
+
 ## Install
 | Agent | Command |
 |---|---|
