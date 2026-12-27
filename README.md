@@ -1,6 +1,6 @@
 # Jackalope skills
 
-Twelve agent skills for taking work from a rough idea to a clean, designed result. Each is a plain `SKILL.md` folder. MIT.
+Fifteen agent skills for taking work from a rough idea to a clean, designed result. Each is a plain `SKILL.md` folder. MIT.
 
 The [Jackalope](https://github.com/Thoughtformer/jackalope) app (v0.5.1 and later) installs this pack and tells each agent on a project team which skill to use when.
 
@@ -77,5 +77,20 @@ Call one with `/jackalope:name` (Claude Code), `$name` (Codex) or `/name` (other
 
 These four are adapted from [mattpocock/skills](https://github.com/mattpocock/skills) (MIT, © Matt Pocock; commit 688f28b: to-spec, to-tickets, code-review, retro) and [pstack](https://github.com/cursor/plugins/tree/main/pstack) (MIT, © Lauren Tan; commit 3f7f415: architect, how, why, prove-it-works, encode-lessons-in-structure), with ideas from [superpowers](https://github.com/obra/superpowers) and [agent-skills](https://github.com/addyosmani/agent-skills) (both MIT).
 
+### scout
+**Does:** reads a fixed list of trusted sources about each agent and model, compares them for the jobs you have, and proposes changes to who does what. It changes nothing until you approve.
+**Use it:** when a new model or agent appears, when ratings are over 60 days old, or when asked which one should do a job.
+**Why:** model advice goes stale quickly, and advice from memory is a guess.
+
+### t3l
+**Does:** "toe the line". Looks at every agent terminal in the project, then tells each to carry on where it left off. It skips any agent that is waiting at a question, out of usage or already working, and never answers a prompt for you.
+**Use it:** after a restart, a reboot or a usage reset. It needs the Jackalope app and Node.
+**Why:** resuming four agents by hand is slow and easy to get wrong.
+
+### almanac
+**Does:** the orchestrator records what made teamwork better or worse, with evidence, across all your projects. A lesson becomes a rule only when there is enough evidence and you approve it. Other agents read a copy inside the project.
+**Use it:** at the start of work, and after a task or session.
+**Why:** without it, every project relearns the same lessons. The library is your own private folder; none of it is in this pack.
+
 ## Do they work?
-Partly shown. In [a small with-and-without test](evals/RESULTS.md), `roundup`, `antlers` and `tuneup` made the agent stop and involve the user 3 times out of 3, against 0 out of 3 without. `trailhead`, `kindling` and `lean-execution` showed no measured difference. `corral` and `backtrail` were run once on a small messy sample project, with no comparison. The test does not measure whether the finished software is better.
+Partly shown. In [a small with-and-without test](evals/RESULTS.md), `roundup`, `antlers` and `tuneup` made the agent stop and involve the user 3 times out of 3, against 0 out of 3 without. `trailhead`, `kindling` and `lean-execution` showed no measured difference. `scout`, `t3l` and `almanac` have not been compared with and without. `almanac` has tests of its rules only. `t3l` has automated or manual checks of its plan only; sending with `--go` has not yet been tried on live agents. `corral` and `backtrail` were run once on a small messy sample project, with no comparison. The test does not measure whether the finished software is better.
