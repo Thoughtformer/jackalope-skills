@@ -1,6 +1,6 @@
 # Jackalope skills
 
-Fifteen agent skills for taking work from a rough idea to a clean, designed result. Each is a plain `SKILL.md` folder. MIT.
+Seventeen agent skills for taking work from a rough idea to a clean, designed result. Each is a plain `SKILL.md` folder. MIT.
 
 The [Jackalope](https://github.com/Thoughtformer/jackalope) app (v0.5.1 and later) installs this pack and tells each agent on a project team which skill to use when.
 
@@ -53,6 +53,16 @@ Call one with `/jackalope:name` (Claude Code), `$name` (Codex) or `/name` (other
 **Does:** builds a planned, ordered set of commits for work that was never under version control, after a secrets check. It does not backdate or invent versions.
 **Use it:** before the first commit or push of existing work.
 **Why:** one giant first commit is hard to review, and a faked timeline is a false record.
+
+### uiux-recall
+**Does:** before design work, reads what made earlier projects better: type, color, themes, layout, alignment, components, interaction and wording.
+**Use it:** before designing or restyling anything.
+**Why:** design lessons are usually relearned on every project.
+
+### uiux-improve
+**Does:** mines a project's design notes and history, keeps only the decisions that survived and made it better, with the reason and evidence, in your own private library.
+**Use it:** after an accepted design change, or when a project is connected or finished.
+**Why:** the record compounds across projects. Your library stays in your private folder; nothing of it is in this pack.
 
 ### lean-execution
 **Does:** the task you gave and nothing else.
